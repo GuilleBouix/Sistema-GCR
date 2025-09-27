@@ -1,0 +1,16 @@
+# Archivos temporales
+*.vbw
+*.log
+*.tmp
+*.bak
+*.obj
+*.pdb
+
+# Compilados
+*.exe
+*.dll
+*.ocx
+
+# Archivos del sistema
+Thumbs.db
+Desktop.ini
